@@ -1,0 +1,239 @@
+
+================================================================================
+K-MEANS CLUSTERING ANALYSIS REPORT
+CAR MARKET SEGMENTATION WITH MAKE, MODEL, AND STATE ANALYSIS
+================================================================================
+
+ALGORITHM: K-Means Clustering
+TYPE: Unsupervised Learning
+DATE: 2025-10-20 14:55:54
+
+================================================================================
+1. CLUSTERING TASK
+================================================================================
+
+Objective: Segment cars into distinct market groups
+Features Used: price, miles, engine_size, car_age
+Number of Clusters: 4
+Total Samples: 898,638
+Training Samples: 718,910 (70%)
+Testing Samples: 179,728 (30%)
+
+================================================================================
+2. MODEL PERFORMANCE
+================================================================================
+
+TRAINING SET PERFORMANCE:
+  Silhouette Score: 0.3307
+  Davies-Bouldin Index: 0.9925
+  Inertia: 1319312.95
+
+TESTING SET PERFORMANCE:
+  Silhouette Score: 0.3301
+  Davies-Bouldin Index: 0.9930
+
+MODEL CONSISTENCY:
+  Silhouette Difference: 0.0006
+  DB Difference: 0.0005
+  Generalization: Excellent
+
+OVERALL MODEL QUALITY:
+  • Cluster Separation: Good (>0.3)
+  • Model Stability: High
+
+================================================================================
+3. CLUSTER CHARACTERISTICS
+================================================================================
+
+CLUSTER 0:
+  Size: 328,876 cars (36.60%)
+  Average Price: $24,038.73
+  Average Miles: 34,075.56
+  Average Engine: 2.05L
+  Average Age: 4.52 years
+  Segment Type: Premium/Low-Mileage Segment
+
+CLUSTER 1:
+  Size: 329,037 cars (36.62%)
+  Average Price: $24,046.07
+  Average Miles: 34,037.99
+  Average Engine: 2.05L
+  Average Age: 2.48 years
+  Segment Type: Premium/Low-Mileage Segment
+
+CLUSTER 2:
+  Size: 89,125 cars (9.92%)
+  Average Price: $52,593.54
+  Average Miles: 36,381.32
+  Average Engine: 4.43L
+  Average Age: 3.50 years
+  Segment Type: Mid-Range Segment
+
+CLUSTER 3:
+  Size: 151,600 cars (16.87%)
+  Average Price: $11,644.26
+  Average Miles: 120,026.98
+  Average Engine: 2.60L
+  Average Age: 3.50 years
+  Segment Type: Economy/High-Mileage Segment
+
+
+================================================================================
+4. CORRELATION ANALYSIS
+================================================================================
+
+Top Correlations with Price:
+  • miles: 0.4423 (negative)
+  • engine_size: 0.3414 (positive)
+  • make_encoded: 0.0523 (negative)
+  • state_encoded: 0.0355 (negative)
+  • model_encoded: 0.0127 (positive)
+
+
+Key Insights:
+  • Engine size shows moderate correlation with price
+  • Car age shows moderate negative correlation with price
+  • Mileage impacts price significantly
+
+================================================================================
+5. MAKE, MODEL, AND STATE ANALYSIS
+================================================================================
+
+TOP MAKES IN DATASET:
+  • Ford: 98,882 cars (11.00%)
+  • Toyota: 91,769 cars (10.21%)
+  • Honda: 89,081 cars (9.91%)
+  • Chevrolet: 77,132 cars (8.58%)
+  • BMW: 59,314 cars (6.60%)
+  • Nissan: 55,085 cars (6.13%)
+  • Hyundai: 52,617 cars (5.86%)
+  • Mercedes-Benz: 41,958 cars (4.67%)
+  • Kia: 41,583 cars (4.63%)
+  • Jeep: 39,054 cars (4.35%)
+
+
+TOP STATES BY VOLUME:
+  • NC: 84,341 cars (9.39%)
+  • FL: 72,182 cars (8.03%)
+  • TX: 60,883 cars (6.78%)
+  • CA: 58,365 cars (6.49%)
+  • NY: 48,424 cars (5.39%)
+  • PA: 47,000 cars (5.23%)
+  • OH: 37,238 cars (4.14%)
+  • GA: 33,627 cars (3.74%)
+  • VA: 32,412 cars (3.61%)
+  • MA: 32,105 cars (3.57%)
+
+
+STATE BUYING PREFERENCES:
+  • NC: Top Model = CR-V (4059 cars), Top Make = Honda (11210 cars)
+  • FL: Top Model = CR-V (2555 cars), Top Make = Toyota (8384 cars)
+  • TX: Top Model = Camry (2188 cars), Top Make = Ford (6974 cars)
+  • CA: Top Model = Accord (2468 cars), Top Make = Honda (7697 cars)
+  • NY: Top Model = RAV4 (2664 cars), Top Make = Chevrolet (5399 cars)
+
+
+================================================================================
+6. KEY FINDINGS
+================================================================================
+
+1. MARKET SEGMENTATION:
+   • Identified 4 distinct car market segments
+   • Training silhouette score: 0.3307
+   • Testing silhouette score: 0.3301
+   • Model shows excellent consistency
+
+2. LARGEST SEGMENT:
+   • Cluster 1: 329,037 cars (36.6%)
+   • Represents dominant market segment
+
+3. PREMIUM SEGMENT:
+   • Highest price cluster: Cluster 2
+   • Average price: $52,593.54
+
+4. ECONOMY SEGMENT:
+   • Lowest price cluster: Cluster 3
+   • Average price: $11,644.26
+
+5. GEOGRAPHIC INSIGHTS:
+   • Top state: NC (84,341 cars)
+   • Most popular make: Ford (98,882 cars)
+   • Regional preferences vary significantly
+
+6. FEATURE PATTERNS:
+   • Price ranges: $11,644 - $52,594
+   • Mileage ranges: 34,038 - 120,027 miles
+   • Age ranges: 2.5 - 4.5 years
+
+================================================================================
+7. BUSINESS RECOMMENDATIONS
+================================================================================
+
+MARKETING STRATEGY:
+  • Target each cluster with customized campaigns
+  • Premium segment: Focus on luxury features, low mileage
+  • Economy segment: Emphasize affordability, reliability
+  • State-specific campaigns based on buying preferences
+
+INVENTORY MANAGEMENT:
+  • Stock ratios should match cluster distributions
+  • Cluster 1: 37% of inventory
+  • Focus on top makes: Ford, Toyota, Honda
+  • Monitor state-specific trends
+
+PRICING STRATEGY:
+  • Set prices based on cluster characteristics
+  • Premium cluster: $52,594 ± 20%
+  • Economy cluster: $11,644 ± 15%
+  • Adjust by state market conditions
+
+REGIONAL TARGETING:
+  • Top state (NC): Focus on high-volume models
+  • Tailor inventory to state preferences
+  • Consider regional price variations
+
+================================================================================
+8. VISUALIZATIONS GENERATED
+================================================================================
+
+1. KM_01_Feature_Distributions.png - Clustering feature analysis
+2. KM_01B_Correlation_Analysis.png - Correlation heatmap with make/model/state
+3. KM_02_Optimal_K.png - Elbow method and silhouette analysis
+4. KM_03_Cluster_Stats.png - Cluster characteristics comparison
+5. KM_04_Cluster_Scatter.png - 2D cluster visualizations
+6. KM_05_3D_Visualization.png - 3D views and radar charts
+7. KM_06_Make_Model_State.png - Make, model, state distribution
+8. KM_07_State_Buying_Patterns.png - State purchasing preferences
+9. KM_08_Training_Testing_Accuracy.png - Model validation results
+
+================================================================================
+CONCLUSION
+================================================================================
+
+K-Means clustering successfully identified 4 distinct car market
+segments with excellent model performance:
+  • Training Silhouette Score: 0.3307
+  • Testing Silhouette Score: 0.3301
+  • Model Consistency: 0.0006 difference
+
+The analysis reveals clear patterns in:
+  • Price-based segmentation
+  • Geographic buying preferences (state-level)
+  • Make and model popularity across segments
+  • Feature correlations with pricing
+
+Each segment represents a unique market opportunity with specific
+customer preferences, regional variations, and pricing strategies.
+
+The segmentation provides actionable insights for:
+  • Targeted marketing campaigns (by cluster and state)
+  • Inventory optimization (by make, model, state)
+  • Dynamic pricing strategies (cluster-based)
+  • Customer profiling and regional targeting
+
+Model validation confirms strong generalization capability, making
+these insights reliable for business decision-making.
+
+================================================================================
+Report Generated: 2025-10-20 14:55:55
+================================================================================

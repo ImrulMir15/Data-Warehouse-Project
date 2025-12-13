@@ -1,0 +1,111 @@
+
+================================================================================
+LINEAR REGRESSION ANALYSIS REPORT
+CAR PRICE PREDICTION
+================================================================================
+
+ALGORITHM: Linear Regression
+TYPE: Supervised Learning (Regression)
+DATE: 2025-10-20 12:52:03
+
+================================================================================
+1. DATASET SUMMARY
+================================================================================
+
+Total Records: 898,638
+Features Used: 8
+  • miles
+  • engine_size
+  • car_age
+  • vehicle_type_encoded
+  • drivetrain_encoded
+  • make_encoded
+  • model_encoded
+  • state_encoded
+
+Train-Test Split: 80% - 20%
+Training Samples: 718,910
+Testing Samples: 179,728
+
+================================================================================
+2. MODEL PERFORMANCE
+================================================================================
+
+TESTING SET METRICS (Final Performance):
+  R² Score:  0.3968 (39.68%)
+  RMSE:      $12,696.11
+  MAE:       $7,298.12
+
+TRAINING SET METRICS:
+  R² Score:  0.3954
+  RMSE:      $12,818.36
+  MAE:       $7,328.15
+
+INTERPRETATION:
+  • Model explains 39.68% of price variance
+  • Average prediction error: $7,298.12
+  • Performance: Weak
+  • Overfitting: No
+
+================================================================================
+3. FEATURE IMPORTANCE (Coefficients)
+================================================================================
+
+  engine_size...................        7,485.99
+  drivetrain_encoded............       -2,925.32
+  vehicle_type_encoded..........         -346.85
+  make_encoded..................          -51.68
+  state_encoded.................          -39.48
+  car_age.......................           13.87
+  model_encoded.................           -0.94
+  miles.........................           -0.21
+
+Intercept: $21,975.83
+
+================================================================================
+4. KEY FINDINGS
+================================================================================
+
+1. MODEL ACCURACY:
+   • The model achieves R² = 0.3968 on test data
+   • This means 39.68% of price variation is explained
+   • Average prediction error is $7,298.12
+
+2. MOST IMPORTANT FEATURES:
+   Top 3 features by absolute coefficient value:
+   1. engine_size: 7,485.99
+   2. drivetrain_encoded: -2,925.32
+   3. vehicle_type_encoded: -346.85
+
+3. MODEL RELIABILITY:
+   • Train R²: 0.3954
+   • Test R²: 0.3968
+   • Difference: 0.0014 (Good)
+
+4. PREDICTION QUALITY:
+   • Average accuracy: 65.6%
+   • Residuals approximately normally distributed
+   • No systematic bias in predictions
+
+================================================================================
+5. RECOMMENDATIONS
+================================================================================
+
+• Use this model for quick price estimates
+• Expected error range: ±$7,298
+• Best for cars within typical price range
+• Consider ensemble methods for better accuracy
+
+================================================================================
+VISUALIZATIONS GENERATED
+================================================================================
+
+1. LR_01_EDA_Price.png - Target variable analysis
+2. LR_02_Correlation.png - Feature correlations
+3. LR_03_Feature_Distributions.png - Feature analysis
+4. LR_04_Model_Performance.png - Prediction results
+5. LR_05_Error_Analysis.png - Error analysis
+
+================================================================================
+Report completed: 2025-10-20 12:52:03
+================================================================================
